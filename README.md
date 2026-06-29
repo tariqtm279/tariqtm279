@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋, I'm Torik
 
-<!--
-**tariqtm279/tariqtm279** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Informatics Student at Diponegoro University
 
-Here are some ideas to get you started:
+💻 Passionate about Data Science and Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Machine Learning, Web Development, and Artificial Intelligence
+
+## 🚀 About Me
+
+- 📊 Interested in Data Science
+- 🤖 Exploring Machine Learning & AI
+- 🌱 Always learning new technologies
+- 🎯 Open to collaboration on interesting projects
+
+## 🛠️ Tech Stack
+
+- Python
+- C++
+- Java
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+---
+⭐ Thanks for visiting my profile!
