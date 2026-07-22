@@ -3,7 +3,7 @@
 <!-- Wave Header -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a7a1a&height=120&section=header&text=&animation=fadeIn" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a7a1a&height=60&text=Hello+dear,&fontColor=000000&fontSize=30&fontAlign=50&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1a7a1a&height=60&text=Hello+there!,&fontColor=000000&fontSize=30&fontAlign=50&fontAlignY=50" width="100%" />
 <img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=it's+Thariq.&fontColor=ffffff&fontSize=30&fontAlign=50&fontAlignY=50" width="100%" />
 
 <p>
