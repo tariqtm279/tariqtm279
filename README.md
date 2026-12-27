@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Thariq Munawar — Informatics Student, Universitas Diponegoro" />
+  <img src="./assets/hero.svg" width="100%" alt="Arsy Thariq Munawar — Informatics Student, Universitas Diponegoro" />
 </p>
 
 <p align="center">
