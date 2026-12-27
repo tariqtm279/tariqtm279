@@ -1,124 +1,184 @@
-<div align="center">
-
-<!-- Wave Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a7a1a&height=120&section=header&text=&animation=fadeIn" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a7a1a&height=60&text=Hello+there!,&fontColor=000000&fontSize=30&fontAlign=50&fontAlignY=50" width="100%" />
-<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=60&text=it's+Thariq.&fontColor=ffffff&fontSize=30&fontAlign=50&fontAlignY=50" width="100%" />
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=1000&color=1a7a1a&center=true&vCenter=true&width=650&lines=Data+Science+Enthusiast;Always+Learning." alt="Typing SVG" />
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Thariq Munawar — Informatics Student, Universitas Diponegoro" />
 </p>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=tariqtm279&style=flat-square&color=1a7a1a&label=Profile+Views" />
-  <img src="https://img.shields.io/github/followers/tariqtm279?label=Followers&style=flat-square&color=1a7a1a&labelColor=000000" />
+<p align="center">
+  <a href="mailto:arsytm@students.undip.ac.id"><img src="https://img.shields.io/badge/Email-arsytm%40students.undip.ac.id-161b22?style=flat-square&logo=gmail&logoColor=3fb950&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://linkedin.com/in/arsymunawar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-arsymunawar-161b22?style=flat-square&logo=linkedin&logoColor=3fb950&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://www.credly.com/users/arsy-thariq-munawar.088331f9"><img src="https://img.shields.io/badge/Credly-3%20Badges-161b22?style=flat-square&logo=credly&logoColor=3fb950&labelColor=0d1117" alt="Credly" /></a>
+  <a href="https://github.com/tariqtm279"><img src="https://img.shields.io/badge/GitHub-tariqtm279-161b22?style=flat-square&logo=github&logoColor=3fb950&labelColor=0d1117" alt="GitHub" /></a>
 </p>
 
-</div>
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
----
+## About Me
 
-## > about_me
+<table width="100%">
+  <tr>
+    <td width="48%" valign="top">
+      <p>I am an undergraduate <b>Informatics (S1 Informatika)</b> student at <b>Universitas Diponegoro</b>.</p>
+      <p>Interested in software development, data, and cloud technologies. Focused on building practical solutions and exploring different areas of computing through coursework, team projects, and applied certifications.</p>
+    </td>
+    <td width="52%" valign="top">
+      <b>Core Areas of Interest</b>
+      <br /><br />
+      <ul>
+        <li><b>Software Development</b> — Web &amp; mobile apps, OOP design, collaborative engineering.</li>
+        <li><b>Data Science &amp; Analytics</b> — Data engineering, indicator visualization, reporting.</li>
+        <li><b>Cloud Computing</b> — AWS fundamentals, managed services, web deployment.</li>
+        <li><b>Database Systems</b> — Relational modeling, SQL, Firestore &amp; Supabase backends.</li>
+        <li><b>Emerging Technologies</b> — Generative AI foundations &amp; NLP workflows.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-```python
-class Thariq:
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-    university  = "Universitas Diponegoro, Semarang"
-    major       = "S1 Informatika"
-    semester    = "Genap 2025/2026"
+## Tech Stack & Tools
 
-    interests   = [
-        "Data Science",
-        "Software Development",
-        "Internet of Things",
-    ]
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3fb950) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3fb950) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=3fb950) ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=3fb950) ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=3fb950) ![C](https://img.shields.io/badge/C-161b22?style=flat-square&logo=c&logoColor=3fb950) ![PHP](https://img.shields.io/badge/PHP-161b22?style=flat-square&logo=php&logoColor=3fb950) |
+| **Web & Mobile** | ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=3fb950) ![React Native](https://img.shields.io/badge/React%20Native-161b22?style=flat-square&logo=react&logoColor=3fb950) ![Expo](https://img.shields.io/badge/Expo-161b22?style=flat-square&logo=expo&logoColor=3fb950) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=3fb950) ![Laravel](https://img.shields.io/badge/Laravel-161b22?style=flat-square&logo=laravel&logoColor=3fb950) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=3fb950) ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=3fb950) ![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css&logoColor=3fb950) |
+| **Data, Cloud & DB** | ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-161b22?style=flat-square&logo=aws&logoColor=3fb950) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=3fb950) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=3fb950) ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3fb950) ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-161b22?style=flat-square&logoColor=3fb950) |
+| **Tools & Graphics** | ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=3fb950) ![GitHub](https://img.shields.io/badge/GitHub-161b22?style=flat-square&logo=github&logoColor=3fb950) ![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=flat-square&logoColor=3fb950) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=3fb950) ![OpenGL](https://img.shields.io/badge/OpenGL-161b22?style=flat-square&logo=opengl&logoColor=3fb950) |
 
-    currently_learning = [
-        "Machine Learning",
-        "Computer Vision",
-        "Algorithm Analysis",    # Boyer-Moore, Backtracking, Brute Force
-    ]
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-    current_projects = [
-        "Analisis Algoritma pada Pencarian Teks Al-Quran Digital",
-        "WarungBudget AI — meal budgeting app for Undip students",
-    ]
+## Selected Projects
 
-    motto = "Build. Learn. Repeat."
-```
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/WEB%20PLATFORM-0e1c14?style=flat-square&color=1f4a2d" alt="Web Platform" /></p>
+      <h3><a href="https://github.com/tariqtm279/Proyek-Web-Platform-Reservasi-Fasilitas-Kampus">Ruang Kampus</a></h3>
+      <p>Campus facility reservation (30-minute slots) and damage reporting platform supporting visitor, student, staff, and admin roles.</p>
+      <p><b>Contribution:</b> 23 commits on a team project — facility and damage-report status workflows, staff/admin UI refinements, and CSV/Excel/PDF reporting.</p>
+      <p><code>Laravel</code> <code>PHP</code> <code>MySQL</code> <code>Blade</code> <code>Tailwind CSS</code> <code>JavaScript</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/MOBILE%20APP-0e1c14?style=flat-square&color=1f4a2d" alt="Mobile App" /></p>
+      <h3><a href="https://github.com/aprilliaabl/mobile-ppk-Kel8-Week6">Mobile Practicum Attendance</a></h3>
+      <p>Multi-role mobile practicum attendance app (Praktikan, Asprak, Aslab) with real-time sessions, lab geofencing, late-attendance fines, and payment tracking.</p>
+      <p><b>Contribution:</b> 33 commits — Firestore lab CRUD, 10m geofence maps (Leaflet WebView), late-fine automation, Midtrans sandbox backend (Vercel), and Firebase Auth setup.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Firebase</code> <code>Leaflet</code> <code>Midtrans</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/DATA%20VISUALIZATION-0e1c14?style=flat-square&color=1f4a2d" alt="Data Visualization" /></p>
+      <h3><a href="https://github.com/tariqtm279/Magang-Bappeda-Infografis-Indikator-Makro-Provinsi-Banten">Banten Macro Indicators</a></h3>
+      <p>21-slide regional development infographic series covering economic growth (PDRB/LPE), poverty, unemployment, IPM, and digital indicators across Banten Province.</p>
+      <p><b>Contribution:</b> Compiled indicator visualizations and source methodology documentation (BPS, SIPD, Komdigi) during an internship at BAPPEDA Provinsi Banten.</p>
+      <p><code>Data Visualization</code> <code>Public Statistics</code> <code>BPS</code> <code>SIPD</code> <code>Open Data</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="https://img.shields.io/badge/SYSTEMS%20%26%20GRAPHICS-0e1c14?style=flat-square&color=1f4a2d" alt="Systems and Graphics" /></p>
+      <h3><a href="https://github.com/tariqtm279/Airplane-Shooter-Game">Airplane Flight Shooter</a></h3>
+      <p>2D arcade airplane shooter built in C++ with OpenGL and GLUT to apply real-time rendering, collision detection, and modular game state design.</p>
+      <p><b>Contribution:</b> Implemented real-time movement and shooting mechanics, enemy spawning, health/score tracking, scrolling backgrounds, and Menu/Playing/Game Over states.</p>
+      <p><code>C++</code> <code>OpenGL</code> <code>GLUT</code></p>
+    </td>
+  </tr>
+</table>
 
----
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-## $ tech_stack
+## GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tariqtm279&bg_color=0d1117&color=8b949e&line=2ea043&point=3fb950&area=true&area_color=163621&hide_border=true" alt="Thariq Munawar GitHub Contribution Activity Graph" />
+</p>
 
-**Languages**
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tariqtm279&theme=github_dark" alt="Thariq Munawar GitHub Statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tariqtm279&theme=github_dark" alt="Thariq Munawar Repositories per Language" />
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js" />
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-**Web & DB**
+## Certifications & Achievements
 
-<img src="https://skillicons.dev/icons?i=html,css,mysql" />
+### 1. Internship — BAPPEDA Provinsi Banten
+**Data Visualization Intern** · Badan Perencanaan Pembangunan Daerah Provinsi Banten
 
-**Tools**
+Developed the 21-slide *Infografis Indikator Makro Provinsi Banten* covering regional macroeconomic growth, social welfare, resilience, and digital transformation based on official BPS, SIPD, and Komdigi datasets.
+[View Project Repository →](https://github.com/tariqtm279/Magang-Bappeda-Infografis-Indikator-Makro-Provinsi-Banten)
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+### 2. Credly Digital Badges — AWS Academy
+Verified digital training badges issued by **Amazon Web Services Training and Certification** · [View Public Credly Profile →](https://www.credly.com/users/arsy-thariq-munawar.088331f9)
 
-</div>
+<table width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.credly.com/badges/aeddebc5-289a-44ea-99c8-3b6103114a06/public_url">
+        <img src="https://images.credly.com/images/683b2e3c-0d28-42a2-ab84-7203a209f9d0/blob" width="105" alt="AWS Academy Graduate - Machine Learning for Natural Language Processing" />
+      </a>
+      <br />
+      <b>Machine Learning for NLP</b>
+      <br />
+      <sub>AWS Academy · Dec 24, 2026</sub>
+      <br />
+      <sub><a href="https://www.credly.com/badges/aeddebc5-289a-44ea-99c8-3b6103114a06/public_url">Verify Badge</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.credly.com/badges/5dedbf4b-f553-4902-b14e-53f5743aa9bc/public_url">
+        <img src="https://images.credly.com/images/8a28a66c-151d-4f2d-b021-ca7d3e146437/blob" width="105" alt="AWS Academy Graduate - Data Engineering" />
+      </a>
+      <br />
+      <b>Data Engineering</b>
+      <br />
+      <sub>AWS Academy · Dec 16, 2026</sub>
+      <br />
+      <sub><a href="https://www.credly.com/badges/5dedbf4b-f553-4902-b14e-53f5743aa9bc/public_url">Verify Badge</a></sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.credly.com/badges/d251651e-4599-499e-a547-e9fe128e5b75/public_url">
+        <img src="https://images.credly.com/images/7fa09e71-4149-4d59-9066-14fc8a3e0f39/blob" width="105" alt="AWS Academy Graduate - Generative AI Foundations" />
+      </a>
+      <br />
+      <b>Generative AI Foundations</b>
+      <br />
+      <sub>AWS Academy · Dec 15, 2026</sub>
+      <br />
+      <sub><a href="https://www.credly.com/badges/d251651e-4599-499e-a547-e9fe128e5b75/public_url">Verify Badge</a></sub>
+    </td>
+  </tr>
+</table>
 
----
+### 3. Oracle Academy — Database Design
+**Award of Final Exam Completion** · Issued January 2, 2026 · Oracle Academy &amp; Universitas Diponegoro
 
-## ~ github_analytics
+Satisfactory completion of the *Database Design* course final exam.
+[View Credential →](https://www.linkedin.com/in/arsymunawar/overlay/Certifications/1265063488/treasury/?profileId=ACoAAE3HdDEBuucYxc9MVmgdF9rqKjA2rUg8_xE)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=tariqtm279&theme=chartreuse-dark&hide_border=true" />
-</div>
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</p>
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tariqtm279&theme=github_dark" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tariqtm279&theme=github_dark" />
-</div>
+## Contact & Social Links
 
----
+<p align="center">
+  <a href="mailto:arsytm@students.undip.ac.id"><img src="https://img.shields.io/badge/Email-arsytm%40students.undip.ac.id-161b22?style=flat-square&logo=gmail&logoColor=3fb950&labelColor=0d1117" alt="Email" /></a>
+  <a href="https://linkedin.com/in/arsymunawar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-arsymunawar-161b22?style=flat-square&logo=linkedin&logoColor=3fb950&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="https://www.credly.com/users/arsy-thariq-munawar.088331f9"><img src="https://img.shields.io/badge/Credly-Badges-161b22?style=flat-square&logo=credly&logoColor=3fb950&labelColor=0d1117" alt="Credly" /></a>
+  <a href="https://github.com/tariqtm279"><img src="https://img.shields.io/badge/GitHub-tariqtm279-161b22?style=flat-square&logo=github&logoColor=3fb950&labelColor=0d1117" alt="GitHub" /></a>
+  <a href="https://instagram.com/arsymunawar_"><img src="https://img.shields.io/badge/Instagram-arsymunawar__-161b22?style=flat-square&logo=instagram&logoColor=3fb950&labelColor=0d1117" alt="Instagram" /></a>
+</p>
 
-## @ contribution_activity
+<br />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tariqtm279&theme=github-dark&bg_color=000000&color=1a7a1a&line=1a7a1a&point=1a7a1a&hide_border=true" />
-</div>
-
----
-
-## /> featured_projects
-
-<div align="center">
-  <a href="https://github.com/tariqtm279/GameProjectGTI">
-    <img src="https://img.shields.io/badge/GameProjectGTI-1a7a1a?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-  <a href="https://github.com/tariqtm279/ProyekTubesGTI">
-    <img src="https://img.shields.io/badge/ProyekTubesGTI-1a7a1a?style=for-the-badge&logo=github&logoColor=black" />
-  </a>
-</div>
-
----
-
-## _ connect
-
-<div align="center">
-
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arsymunawar)
-  [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arsymunawar_)
-  [![Email](https://img.shields.io/badge/Email-1a7a1a?style=for-the-badge&logo=gmail&logoColor=black)](mailto:arsytm@students.undip.ac.id)
-  [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=1a7a1a)](https://github.com/tariqtm279)
-
-</div>
-
----
-
-<div align="center">
-  <i>"It's not a bug, it's an undocumented feature."</i>
-  <br/><br/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1a7a1a&height=80&section=footer" />
-</div>
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Thariq Munawar — Informatics, Universitas Diponegoro" />
+</p>
