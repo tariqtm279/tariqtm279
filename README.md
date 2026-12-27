@@ -96,12 +96,12 @@
 ## GitHub Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tariqtm279&bg_color=0d1117&color=8b949e&line=2ea043&point=3fb950&area=true&area_color=163621&hide_border=true" alt="Thariq Munawar GitHub Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tariqtm279&bg_color=0d1117&color=8b949e&line=2ea043&point=3fb950&area=true&area_color=163621&hide_border=true" alt="Arsy Thariq Munawar GitHub Contribution Activity Graph" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tariqtm279&theme=github_dark" alt="Thariq Munawar GitHub Statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tariqtm279&theme=github_dark" alt="Thariq Munawar Repositories per Language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tariqtm279&theme=github_dark" alt="Arsy Thariq Munawar GitHub Statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tariqtm279&theme=github_dark" alt="Arsy Thariq Munawar Repositories per Language" />
 </p>
 
 <p align="center">
